@@ -39,8 +39,13 @@ def beranda():
     return {"pesan": "API KRS berjalan"}
 
 
+@app.get("/halo/{nama}")
+def halo(nama: str):
+    return {"pesan": f"Halo, {nama}!"}
+
+
 @app.get("/matkul")
-def daftar_matkul(sks: int | None = None, batas: int = 5):
+def daftar_matkul(sks: int | None = None, batas: int = 13):  # 5 + A (A = 8)
     hasil = [m for m in DATA if sks is None or m["sks"] == sks]
     return hasil[:batas]
 
