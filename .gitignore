@@ -6,3 +6,4 @@ RPS_MK_IF25-22014.pdf
 node_modules/
 .next/
 __pycache__/
+.env
